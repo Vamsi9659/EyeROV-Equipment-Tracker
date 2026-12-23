@@ -1,0 +1,20 @@
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.available {
+  background-color: #dcfce7;
+  color: green;
+}
+
+.in-use {
+  background-color: #dbeafe;
+  color: blue;
+}
+
+.maintenance {
+  background-color: #fee2e2;
+  color: red;
+}

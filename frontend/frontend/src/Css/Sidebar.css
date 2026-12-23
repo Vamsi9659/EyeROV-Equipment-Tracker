@@ -1,0 +1,64 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background-color: white;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+}
+
+.sidebar-brand {
+  margin-bottom: 40px;
+}
+
+.brand-icon {
+  color: rgb(247, 153, 242);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.brand-info h2 {
+  margin: 5px 0;
+  color: black;
+}
+
+.brand-info span {
+  color: grey;
+  font-size: 12px;
+}
+
+.menu-label {
+  color: grey;
+  font-size: 12px;
+}
+
+.menu-item {
+  display: block;
+  padding: 12px;
+  text-decoration: none;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.menu-item.active {
+  color: rgb(255, 0, 251);
+  background-color: #f0f5ff;
+}
+
+.sidebar-footer {
+  margin-top: 250px;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+.footer-icon {
+  color: rgb(216, 89, 216);
+}
+
+.sidebar-footer h4 {
+  margin-bottom: 5px;
+}
+
+.sidebar-footer span {
+  color: grey;
+  font-size: 11px;
+}

@@ -1,0 +1,33 @@
+.equipment-table {
+  padding: 20px;
+  background-color: white;
+}
+
+.equipment-table h3 {
+  color: #333;
+}
+
+.equipment-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.equipment-table th,
+.equipment-table td {
+  border-bottom: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.equipment-table th {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.equipment-table button {
+  padding: 6px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
